@@ -1,0 +1,250 @@
+body {
+    background-color: rgb(252, 212, 220);
+}
+
+span {
+    font-family: "Pacifico", cursive;
+    color: #7A3E4A;
+}
+
+ul li {
+    list-style: none;
+    margin-left: 150px;
+}
+
+/* header nav */
+header {
+    background-color: #F6DADF;
+    height: 15vh;
+    background-image: url("header\ banner.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    justify-content: space-evenly;
+}
+
+.logo-image {
+    width: 100px;
+    height: 97px;
+    float: left;
+}
+
+header ul li {
+    list-style: none;
+    padding-left: 12px;
+    font-size: 35px;
+    display: inline;
+    justify-content: space-between;
+    gap: 5rem;
+}
+
+ul li a {
+    text-decoration: none;
+    color: #7A3E4A;
+    font-weight: bold;
+}
+
+header ul li a:hover {
+    color: antiquewhite;
+    transition: background-color 0.5s ease-in;
+    -webkit-text-stroke: 1px #7A3E4A;
+}
+
+.reservations {
+    float: right;
+    margin-right: 20px;
+    background-color: rgb(243, 77, 179);
+    width: 140px;
+    height: 35px;
+    border-radius: 999px;
+    font-weight: bold;
+    border: 2px solid black;
+}
+
+/* home-page */
+h1 {
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-size: 80px;
+    color: #7A3E4A;
+    margin-left: 80px;
+}
+
+.home-page .caption {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #7A3E4A;
+    margin-left: 115px;
+    position: relative;
+    top: -65px;
+    font-size: 30px;
+}
+
+.home-page img {
+    transform: scaleX(-1) scale(0.6);
+    position: relative;
+    top: -520px;
+    bottom: 0;
+    left: 300px;
+    float: right;
+    margin-right: 40px;
+    margin-bottom: -700px;
+    max-width: 100%;
+}
+
+.home-page button {
+    background-color: rgb(243, 77, 179);
+    width: 480px;
+    height: 80px;
+    border-radius: 999px;
+    border: 2px solid black;
+    font-size: 30px;
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-left: 110px;
+    position: relative;
+}
+
+hr {
+    border: 2px solid #7A3E4A;
+}
+
+/* specialities page */
+h2 {
+    font-family: "Pacifico", cursive;
+    font-weight: 300;
+    font-style: italic;
+    font-size: 40px;
+    color: #7A3E4A;
+    text-align: center;
+    display: block;
+}
+
+.specialties-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    row-gap: 2rem;
+    margin-bottom: 50px;
+}
+
+.specialties img {
+    display: grid;
+    width: 100%;
+    border-radius: 25px;
+    object-fit: contain;
+}
+
+.specialties figcaption {
+    color: #7A3E4A;
+    font-size: 36px;
+    text-align: center;
+}
+
+/* menu page */
+.menu-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    row-gap: 3rem;
+}
+
+section {
+    font-style: italic;
+    color: #7A3E4A;
+    font-size: larger;
+    text-align: center;
+    display: inline;
+}
+
+#menu img {
+    width: 100%;
+    max-width: 350px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.products {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px 10px;
+}
+
+#menu p a {
+    text-decoration: underline;
+    font-size: 24px;
+    text-align: center;
+    font-family: "Pacifico", cursive;
+    color: #7A3E4A;
+    font-weight: lighter;
+    margin-left: 480px;
+}
+
+/* about page */
+.about-content {
+    font-size: 20px;
+    padding-left: 12px;
+    color: #7A3E4A;
+}
+
+.main {
+    display: grid;
+    box-sizing: content-box;
+}
+
+/* sign up */
+
+label {
+    display: block;
+    margin: 0.5rem 0;
+}
+
+input {
+    margin-right: 8px;
+    border: 1px solid black;
+    width: 200px;
+    height: 20px;
+}
+
+.agree {
+    margin-right: 5px;
+}
+
+.sign-up {
+    text-align: center;
+    border: 1px solid #7A3E4A;
+    border-radius: 25px;
+    width: fit-content;
+    margin-left: 400px;
+    color: #7A3E4A;
+    padding: 25px;
+}
+
+.sign-up button {
+    background-color: rgb(243, 77, 179);
+    width: 160px;
+    height: 27px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: large;
+    margin-bottom: 10px;
+    border: 2px solid black;
+}
+
+/* footer */
+footer {
+    background-color: cornsilk;
+    padding-left: 13px;
+    display: flex;
+    justify-content: space-around;
+    border-top: 2px solid #7A3E4A;
+}
+
+footer ul li a:hover {
+    color: #F6DADF;
+    transition: scale(1.5) ease-in;
+}
